@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "market_regime": "nan",
+  "date": "2026-12-11",
+  "market_regime": "bear",
   "cash": 703411.4086928354,
   "equity": 703411.4086928354,
   "total_return_pct": -29.658859130716465,
@@ -1596,6 +1596,18 @@
       "candidate_rows": 0,
       "exit_signals": 0,
       "benchmark": 870669.04
+    },
+    {
+      "date": "2026-12-11",
+      "cash": 703411.4086928354,
+      "market_value": 0.0,
+      "equity": 703411.4086928354,
+      "total_return_pct": -29.658859130716465,
+      "positions": 0,
+      "pending_orders": 0,
+      "candidate_rows": 0,
+      "exit_signals": 0,
+      "benchmark": 818219.1
     }
   ]
 }
