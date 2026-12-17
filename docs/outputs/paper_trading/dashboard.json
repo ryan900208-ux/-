@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "market_regime": "bear",
   "cash": 703411.4086928354,
   "equity": 703411.4086928354,
@@ -1631,7 +1631,7 @@
       "pending_orders": 0,
       "candidate_rows": 0,
       "exit_signals": 0,
-      "benchmark": 819172.72
+      "benchmark": 824894.51
     }
   ]
 }
